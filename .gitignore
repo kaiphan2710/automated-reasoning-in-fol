@@ -1,0 +1,11 @@
+# System files
+.DS_Store
+__pycache__/
+
+# Assignment requirements and templates
+*.pdf
+Microsoft+Word+Proceedings+Templates/
+
+# Virtual environment (standard practice)
+venv/
+.env
